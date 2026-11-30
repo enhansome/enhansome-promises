@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "getify",
                 "repo": "You-Dont-Know-JS",
-                "stars": 184847,
+                "stars": 184853,
                 "topics": [
                   "async",
                   "book",
@@ -795,7 +795,7 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2025-09-21T06:45:21Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "sindresorhus",
                 "repo": "p-props",
                 "stars": 201,
@@ -1474,8 +1474,8 @@
                 "id": 52988989,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T00:27:03Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-30T00:27:32Z",
+                "open_issues": 1,
                 "owner": "kevinoid",
                 "repo": "promise-nodeify",
                 "stars": 2,
@@ -1525,7 +1525,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:37:21.502Z",
+    "last_updated": "2026-11-30T02:11:48.668Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful resources for JavaScript Promises",
@@ -1537,7 +1537,7 @@
       "open_issues": 8,
       "owner": "wbinnssmith",
       "repo": "awesome-promises",
-      "stars": 1787,
+      "stars": 1788,
       "topics": []
     },
     "original_repository_sha": "d86b8c7612dde9b58ea80e07bd5d28c04e840338",
